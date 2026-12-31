@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Movie Database</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            background-color: #222;
+            color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .movie-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .poster {
+            width: 120px;
+            height: 170px;
+            background-color: #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #555;
+            border-radius: 5px;
+            flex-shrink: 0;
+            text-align: center;
+        }
+
+        .movie-info h2 {
+            margin: 0 0 8px 0;
+            color: #1a73e8;
+        }
+
+        .movie-info p {
+            margin: 5px 0;
+            line-height: 1.5;
+        }
+
+        .rating {
+            font-weight: bold;
+            color: #e67e22;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #fff;
+            margin-top: 30px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #222;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Movie Database</h1>
+            <p>A simple list of favorite movies</p>
+        </header>
+
+        <section>
+            <div class="movie-card">
+                <div class="poster">Poster<br>Inception</div>
+                <div class="movie-info">
+                    <h2>Inception (2010)</h2>
+                    <p><strong>Genre:</strong> Sci-Fi, Action</p>
+                    <p><strong>Director:</strong> Christopher Nolan</p>
+                    <p class="rating">Rating: 8.8 / 10</p>
+                    <p>A thief who steals corporate secrets through dream-sharing technology is given the task of planting an idea into a CEO's mind.</p>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="poster">Poster<br>Interstellar</div>
+                <div class="movie-info">
+                    <h2>Interstellar (2014)</h2>
+                    <p><strong>Genre:</strong> Sci-Fi, Drama</p>
+                    <p><strong>Director:</strong> Christopher Nolan</p>
+                    <p class="rating">Rating: 8.7 / 10</p>
+                    <p>A team of explorers travels through a wormhole in space in an attempt to ensure humanity's survival.</p>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="poster">Poster<br>The Matrix</div>
+                <div class="movie-info">
+                    <h2>The Matrix (1999)</h2>
+                    <p><strong>Genre:</strong> Sci-Fi, Action</p>
+                    <p><strong>Director:</strong> Lana & Lilly Wachowski</p>
+                    <p class="rating">Rating: 8.7 / 10</p>
+                    <p>A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Quick Summary Table</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Year</th>
+                        <th>Genre</th>
+                        <th>Rating</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Inception</td>
+                        <td>2010</td>
+                        <td>Sci-Fi / Action</td>
+                        <td>8.8</td>
+                    </tr>
+                    <tr>
+                        <td>Interstellar</td>
+                        <td>2014</td>
+                        <td>Sci-Fi / Drama</td>
+                        <td>8.7</td>
+                    </tr>
+                    <tr>
+                        <td>The Matrix</td>
+                        <td>1999</td>
+                        <td>Sci-Fi / Action</td>
+                        <td>8.7</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+</body>
+</html>
